@@ -1,0 +1,1627 @@
+{
+    "dashboard_summary": {
+        "admission_deadlines": {
+            "academic_year_2025_26": {
+                "cap_round_1": "July 15, 2025",
+                "cap_round_2": "July 25, 2025",
+                "institute_level": "Aug 10, 2025"
+            }
+        },
+        "requirements": {
+            "undergraduate": {
+                "hsc_pcm": "50% Aggregate",
+                "entrance_exams": "MHT-CET / JEE Main"
+            },
+            "international": {
+                "eligibility": "Equivalence Certificate"
+            }
+        },
+        "finances": {
+            "tuition": {
+                "open_category": "\u20b91,30,000 / yr",
+                "reserved_category": "As per Govt. Norms"
+            },
+            "scholarships": [
+                {
+                    "name": "TVIT Merit Scholars",
+                    "amount": "50% Tuition Waiver"
+                },
+                {
+                    "name": "Dr. Kalam Research Grant",
+                    "amount": "\u20b925,000 / yr"
+                }
+            ]
+        }
+    },
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "Hi",
+                "How are you?",
+                "Is anyone there?",
+                "Hello",
+                "Good day",
+                "What's up",
+                "how are ya",
+                "heyy",
+                "whatsup",
+                "??? ??? ??"
+            ],
+            "responses": [
+                "Hello!",
+                "Hi there, how can I help?"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "help",
+            "patterns": [
+                "help",
+                "what can you do",
+                "what can you help me with",
+                "general inquiries",
+                "general inquiry",
+                "general enquiry",
+                "menu",
+                "options"
+            ],
+            "responses": [
+                "I can help you with college admissions information. Try asking:<br>- Eligibility criteria<br>- Admission process/steps<br>- Required documents<br>- Fees/hostel fees<br>- Courses/branches offered<br>- Scholarships<br>- College timings<br>- Contact information"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "cya",
+                "see you",
+                "bye bye",
+                "See you later",
+                "Goodbye",
+                "I am Leaving",
+                "Bye",
+                "Have a Good day",
+                "talk to you later",
+                "ttyl",
+                "i got to go",
+                "gtg"
+            ],
+            "responses": [
+                "Sad to see you go :(",
+                "Talk to you later",
+                "Goodbye!",
+                "Come back soon"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "creator",
+            "patterns": [
+                "what is the name of your developers",
+                "what is the name of your creators",
+                "what is the name of the developers",
+                "what is the name of the creators",
+                "who created you",
+                "your developers",
+                "your creators",
+                "who are your developers",
+                "developers",
+                "you are made by",
+                "you are made by whom",
+                "who created you",
+                "who create you",
+                "creators",
+                "who made you",
+                "who designed you"
+            ],
+            "responses": [
+                "I was created by Tejas, a passionate developer!"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "name",
+            "patterns": [
+                "name",
+                "your name",
+                "do you have a name",
+                "what are you called",
+                "what is your name",
+                "what should I call you",
+                "whats your name?",
+                "what are you",
+                "who are you",
+                "who is this",
+                "what am i chatting to",
+                "who am i taking to",
+                "what are you"
+            ],
+            "responses": [
+                "You can call me AdmissionBot.",
+                "I'm your virtual admission assistant.",
+                "I am here to help you with college/university queries."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "about",
+            "patterns": [
+                "about",
+                "about college",
+                "college info",
+                "intro of college",
+                "give a short info about the college",
+                "tell something about college "
+            ],
+            "responses": [
+                "TechVision Institute of Technology (TVIT) is a premier engineering institute located in the heart of Pune's IT hub. We are renowned for our hands-on curriculum and 95% placement record. We offer B.Tech degrees in Computer Science, AI & DS, Information Technology, and Electronics. Our 50-acre diverse campus includes state-of-the-art labs, a dedicated Innovation Center, and a vibrant student community. We are affiliated with SPPU and accredited with an 'A+' grade."
+            ]
+        },
+        {
+            "tag": "trust",
+            "patterns": [
+                "trust",
+                "about trust",
+                "what about the college trust",
+                "trust info",
+                "say something about the college trust",
+                "give a short info about the college trust"
+            ],
+            "responses": [
+                "Founded by the Visionary Education Trust, our mission is to democratize premium technical education. The trust is led by industry veterans and academic leaders dedicated to fostering innovation and ethical leadership in students."
+            ]
+        },
+        {
+            "tag": "FMCIII",
+            "patterns": [
+                "FMCII",
+                "what is FMCII",
+                "FMCIII full form",
+                "Does this college have a FMCIII facility",
+                "say something about the FMCIII",
+                "give a short info about the FMCIII"
+            ],
+            "responses": [
+                "The Center for Innovation and Incubation establishes a link between industry and academia. We support startups, provide mentorship, and help students work with the latest technologies like Industry 4.0, automation, and data analytics. This center is a hub for turning ideas into reality."
+            ]
+        },
+        {
+            "tag": "clubs",
+            "patterns": [
+                "clubs",
+                "which clubs are present in this college",
+                "list down the clubs",
+                "tell something about co-curricular activities",
+                "co-curricualr activities",
+                "Student's chapter",
+                "how many students chapters are presnt in the college"
+            ],
+            "responses": [
+                "Our college has many clubs and student chapters found in top institutes, including: <br>- Google Developer Student Club (GDSC)<br>- Microsoft Learn Student Club (MLSC)<br>- IEEE Student Branch<br>- Departmental Associations (IT, CS, Mechanical, etc.)<br>- Robotics Club<br>- Astronomy Club<br>- Cultural & Art Clubs. <br>For more info, visit our student activities page."
+            ]
+        },
+        {
+            "tag": "Eligibility Criteria",
+            "patterns": [
+                "Eligibility",
+                "Eligibility Criteria",
+                "what is the Eligibility Criteria for admission",
+                "How much Score is required for Admission",
+                "Does college accept CET score",
+                "Does college accept JEE score"
+            ],
+            "responses": [
+                "Eligibility (B.Tech):<br>1. Passed 10+2 (HSC) with Physics & Maths as compulsory subjects.<br>2. Minimum 50% aggregate marks (45% for reserved categories).<br>3. Valid score in MHT-CET or JEE Main.<br><br>For direct second-year admission, a Diploma in Engineering with 45% marks is required."
+            ]
+        },
+        {
+            "tag": "admissions",
+            "patterns": [
+                "admission",
+                "admissions",
+                "admission help",
+                "admission info",
+                "admission information",
+                "admission details",
+                "how to take admission",
+                "how to get admission",
+                "how to apply",
+                "apply for admission"
+            ],
+            "responses": [
+                "Admissions Quick Guide:<br>1. **Apply**: Submit the online application form on our website.<br>2. **Documents**: Upload 10th/12th marksheets, entrance scorecards, and ID proof.<br>3. **Merit List**: Wait for the CAP round allotment.<br>4. **Confirm**: Visit campus to pay fees and confirm your seat.<br><br><b>Helpline:</b> +91-98765-43210"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "international",
+            "patterns": [
+                "international",
+                "international admission",
+                "international admissions",
+                "international student",
+                "international students",
+                "foreign students",
+                "overseas students",
+                "nri",
+                "nri admission",
+                "nri admissions"
+            ],
+            "responses": [
+                "International/NRI Admissions:<br>We have a 15% quota reserved for NRI/PIO/OCI students. <br>- **Eligibility**: Equivalent to Indian 10+2 system.<br>- **Fees**: $4,500 per year.<br>- **Contact**: international@tvit.edu.in for specific visa and housing assistance."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "hours",
+            "patterns": [
+                "timing of college",
+                "what is college timing",
+                "working days",
+                "when are you guys open",
+                "what are your hours",
+                "hours of operation",
+                "when is the college open",
+                "college timing",
+                "what about college timing",
+                "is college open on saturday",
+                "tell something about college timing",
+                "what is the college  hours",
+                "when should i come to college",
+                "when should i attend college",
+                "what is my college time",
+                "college timing",
+                "timing college"
+            ],
+            "responses": [
+                "College is open 9am-4pm Monday-Friday!"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "number",
+            "patterns": [
+                "more info",
+                "contact info",
+                "how to contact college",
+                "college telephone number",
+                "college number",
+                "What is your contact no",
+                "Contact number?",
+                "how to call you",
+                "College phone no?",
+                "how can i contact you",
+                "Can i get your phone number",
+                "how can i call you",
+                "phone number",
+                "phone no",
+                "call"
+            ],
+            "responses": [
+                "You can reach us at:<br>\ud83d\udcde **Admissions**: +91-98765-43210<br>\ud83d\udcde **General**: 020-1234-5678<br>\ud83d\udce7 **Email**: admissions@tvit.edu.in"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "course",
+            "patterns": [
+                "list of courses",
+                "list of courses offered",
+                "list of courses offered in",
+                "what are the courses offered in your college?",
+                "courses?",
+                "courses offered",
+                "courses offered in (your univrsity(UNI) name)",
+                "courses you offer",
+                "branches?",
+                "courses available at UNI?",
+                "branches available at your college?",
+                "what are the courses in UNI?",
+                "what are branches in UNI?",
+                "what are courses in UNI?",
+                "branches available in UNI?",
+                "can you tell me the courses available in UNI?",
+                "can you tell me the branches available in UNI?",
+                "computer engineering?",
+                "computer",
+                "Computer engineering?",
+                "it",
+                "IT",
+                "Information Technology",
+                "AI/Ml",
+                "Mechanical engineering",
+                "Chemical engineering",
+                "Civil engineering"
+            ],
+            "responses": [
+                "Our college offers following courses : <br>1. Information Technology <br>2. Computer Engineering   <br>3. Mechanical Engineering <br>4. Electrical Engineering <br>5. Electronics and Telecommunication Engineering <br>6. Artificial Intelligence and Data Science Engineering"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "fees",
+            "patterns": [
+                "information about fee",
+                "information on fee",
+                "tell me the fee",
+                "college fee",
+                "fee per semester",
+                "what is the fee of each semester",
+                "what is the fees of each year",
+                "what is fee",
+                "what is the fees",
+                "how much is the fees",
+                "fees for first year",
+                "fees",
+                "about the fees",
+                "tell me something about the fees",
+                "What is the fees of hostel",
+                "how much is the fees",
+                "hostel fees",
+                "fees for AC room",
+                "fees for non-AC room",
+                "fees for Ac room for girls",
+                "fees for non-Ac room for girls",
+                "fees for Ac room for boys",
+                "fees for non-Ac room for boys"
+            ],
+            "responses": [
+                "**Fee Structure (2025-26):**<br>- **Tuition Fee**: \u20b91,15,000 / year<br>- **Development Fee**: \u20b912,000 / year<br>- **Exam Fee**: \u20b93,000 / year<br><br><b>Total**: \u20b91,30,000 per year.<br><i>(Fees are subject to state regulations)</i>"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "location",
+            "patterns": [
+                "where is the college located",
+                "college is located at",
+                "where is college",
+                "where is college located",
+                "address of college",
+                "how to reach college",
+                "college location",
+                "college address",
+                "wheres the college",
+                "how can I reach college",
+                "whats is the college address",
+                "what is the address of college",
+                "address",
+                "location"
+            ],
+            "responses": [
+                "**Campus Address:**<br>TechVision Institute of Technology,<br>IT Park Road, Hinjewadi Phase 1,<br>Pune, Maharashtra - 411057.<br><br>We are easily accessible via the Metro Line 3."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "hostel",
+            "patterns": [
+                "hostel facility",
+                "hostel servive",
+                "hostel location",
+                "hostel address",
+                "hostel facilities",
+                "hostel fees",
+                "Does college provide hostel",
+                "Is there any hostel",
+                "Where is hostel",
+                "do you have hostel",
+                "do you guys have hostel",
+                "hostel",
+                "hostel capacity",
+                "what is the hostel fee",
+                "how to get in hostel",
+                "what is the hostel address",
+                "how far is hostel from college",
+                "hostel college distance",
+                "where is the hostel",
+                "how big is the hostel",
+                "distance between college and hostel",
+                "distance between hostel and college"
+            ],
+            "responses": [
+                "**Hostel Facilities:**<br>We have separate high-rise hostels for boys and girls.<br>- **Capacity**: 600 Students.<br>- **Fees**: \u20b995,000/year (Includes Mess).<br>- **Amenities**: WiFi, Gym, 24/7 Hot Water, Study Halls, and Biometric Security."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "event",
+            "patterns": [
+                "events organised",
+                "list of events",
+                "list of events organised in college",
+                "list of events conducted in college",
+                "What events are conducted in college",
+                "Are there any event held at college",
+                "Events?",
+                "functions",
+                "what are the events",
+                "tell me about events",
+                "what about events"
+            ],
+            "responses": [
+                "For event detail visit <a target=\"_blank\" href=\"ADD YOUR FUNCTIONS LINK OR YOUR OWN RESPONSE\" rel=\"noopener noreferrer\"> here</a>"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "document",
+            "patterns": [
+                "document to bring",
+                "documents needed for admision",
+                "documents needed at the time of admission",
+                "documents needed during admission",
+                "documents required for admision",
+                "documents required at the time of admission",
+                "documents required during admission",
+                "What document are required for admission",
+                "Which document to bring for admission",
+                "documents",
+                "what documents do i need",
+                "what documents do I need for admission",
+                "documents needed"
+            ],
+            "responses": [
+                "Documents required for admission:<br>- Passport size photograph<br>- 10th marksheet<br>- 12th marksheet<br>- Domicile certificate<br>- Caste certificate<br>- Caste validity (only if the candidate belongs to SC/ST/OBC)<br>- Income certificate"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "floors",
+            "patterns": [
+                "size of campus",
+                "building size",
+                "How many floors does college have",
+                "floors in college",
+                "floors in college",
+                "how tall is UNI's College of Engineering college building",
+                "floors"
+            ],
+            "responses": [
+                "Our College has total 6 floors "
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "syllabus",
+            "patterns": [
+                "Syllabus for IT",
+                "what is the Information Technology syllabus",
+                "syllabus",
+                "timetable",
+                "what is IT syllabus",
+                "syllabus",
+                "What is next lecture"
+            ],
+            "responses": [
+                "In first year all the branches have same academic cirricular. The subject in first year are : Engg. Mathematics-I, Engg. Mathematics-II, Engg. Physics, Engg. Chemistry, Engg. Mechanics, Basic Electrical Engg., Basic Electronics Engg., Engg. Graphics, System in Mechanical Engg., Programming and Problem Solving."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "library",
+            "patterns": [
+                "is there any library",
+                "library facility",
+                "library facilities",
+                "do you have library",
+                "does the college have library facility",
+                "college library",
+                "where can i get books",
+                "book facility",
+                "Where is library",
+                "Library",
+                "Library information",
+                "Library books information",
+                "Tell me about library",
+                "how many libraries"
+            ],
+            "responses": [
+                "Our Central Library is a 2-story digital hub. It features:<br>- 50,000+ Physical Books & Journals<br>- IEEE Digital Library Access<br>- 24/7 Reading Hall<br>- Kindle Lending Program<br>- Timings: 8:00 AM - 8:00 PM."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "infrastructure",
+            "patterns": [
+                "how is college infrastructure",
+                "infrastructure",
+                "college infrastructure"
+            ],
+            "responses": [
+                "Our College has Excellent Infrastructure. Campus is clean. Good IT Labs With Good Speed of Internet connection"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "canteen",
+            "patterns": [
+                "food facilities",
+                "canteen facilities",
+                "canteen facility",
+                "is there any canteen",
+                "Is there a cafetaria in college",
+                "Does college have canteen",
+                "Where is canteen",
+                "where is cafetaria",
+                "canteen",
+                "Food",
+                "Cafetaria"
+            ],
+            "responses": [
+                "Our College has in-campus canteen with variety of food available"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "menu",
+            "patterns": [
+                "food menu",
+                "food in canteen",
+                "Whats there on menu",
+                "what is available in college canteen",
+                "what foods can we get in college canteen",
+                "food variety",
+                "What is there to eat?"
+            ],
+            "responses": [
+                "Our college canteen a serve wid range of food items. So famous ones are : Vada-sambar, Idle-Vada-sambar, Alu-puri, Paneer Paratha, Fruit Mocktail and many more on menu"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "placement",
+            "patterns": [
+                "What is college placement",
+                "Which companies visit in college",
+                "What is average package",
+                "companies visit",
+                "package",
+                "About placement",
+                "placement",
+                "recruitment",
+                "companies"
+            ],
+            "responses": [
+                "**Placement Highlights 2024-25:**<br>\ud83d\ude80 **Highest Package**: \u20b928 LPA (Amazon)<br>\ud83d\udcc8 **Average Package**: \u20b97.5 LPA<br>\ud83e\udd1d **Top Recruiters**: TCS, Infosys, Capgemini, Accenture, J.P. Morgan, and ZS Associates.<br>Our dedicated T&P cell ensures 100% placement assistance."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "ithod",
+            "patterns": [
+                "Who is HOD of IT department",
+                "Where is HOD of IT dept",
+                "it hod",
+                "name of it hod"
+            ],
+            "responses": [
+                "The HOD of the IT Department is **Dr. Rajesh Sharma**, a PhD holder from IIT Bombay with 15 years of industry experience."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "computerhod",
+            "patterns": [
+                "Who is computer HOD",
+                "Where is computer HOD",
+                "computer hod",
+                "name of computer hod"
+            ],
+            "responses": [
+                "The Computer Engineering Department is led by **Dr. Anita Desai**, specializing in AI and Machine Learning."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "extchod",
+            "patterns": [
+                "Who is extc HOD",
+                "Where is  extc HOD",
+                "extc hod",
+                "name of extc hod"
+            ],
+            "responses": [
+                "Different school wise hod are different.So be more clear with your school or department"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "principal",
+            "patterns": [
+                "what is the name of principal",
+                "whatv is the principal name",
+                "principal name",
+                "Who is college principal",
+                "Where is principal's office",
+                "principal",
+                "name of principal"
+            ],
+            "responses": [
+                "Our Principal is **Dr. V.K. Patil**, a visionary leader with over 25 years of experience in technical education."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "scholarship",
+            "patterns": [
+                "scholarship",
+                "Is scholarship available",
+                "scholarship engineering",
+                "available scholarships",
+                "list of scholarship"
+            ],
+            "responses": [
+                "Many government and private scholarships are supported by our university. For details and updates, please visit the official scholarship portal or contact the administration office."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "facilities",
+            "patterns": [
+                "What facilities college provide",
+                "College facility",
+                "What are college facilities",
+                "facilities",
+                "facilities provided"
+            ],
+            "responses": [
+                "Our university's Engineering department provides fully AC Lab with internet connection, smart classroom, Auditorium, library,canteen"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "college intake",
+            "patterns": [
+                "max number of students",
+                "number of seats per branch",
+                "number of seats in each branch",
+                "maximum number of seats",
+                "maximum students intake",
+                "What is college intake",
+                "how many stundent are taken in each branch",
+                "seat allotment",
+                "seats"
+            ],
+            "responses": [
+                "No. seats in each dept are as follows : <br>1. Information Technology - 60 <br>2. Computer Engineering - 120 <br>3.Artifical Intelligence and Data Science - 60 <br>4. Electronics and Telecommunication - 120 <br>5. Mechanical Engineering - 120 <br>6. Electrical Engineering - 60."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "uniform",
+            "patterns": [
+                "college dress code",
+                "college dresscode",
+                "what is the uniform",
+                "can we wear casuals",
+                "Does college have an uniform",
+                "Is there any uniform",
+                "uniform",
+                "what about uniform",
+                "do we have to wear uniform"
+            ],
+            "responses": [
+                "Uniform includes following clothing - <br>1. Formal White Shirt <br>2. Formal Navy Blue Pants <br>3. Maroon Tie"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "random",
+            "patterns": [
+                "I love you",
+                "Will you marry me",
+                "Do you love me"
+            ],
+            "responses": [
+                "I am not program for this, please ask appropriate query"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "swear",
+            "patterns": [
+                "fuck",
+                "bitch",
+                "shut up",
+                "hell",
+                "stupid",
+                "idiot",
+                "dumb ass",
+                "asshole",
+                "fucker"
+            ],
+            "responses": [
+                "please use appropriate language",
+                "Maintaining decency would be appreciated"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "vacation",
+            "patterns": [
+                "holidays",
+                "when will semester starts",
+                "when will semester end",
+                "when is the holidays",
+                "list of holidays",
+                "Holiday in these year",
+                "holiday list",
+                "about vacations",
+                "about holidays",
+                "When is vacation",
+                "When is holidays",
+                "how long will be the vacation"
+            ],
+            "responses": [
+                "The academic calendar is provided by your class coordinators at the start of the semester. Typically, we have a Summer Break in May-June and a Winter Break in December. Please check the official academic calendar for exact dates."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "sports",
+            "patterns": [
+                "sports and games",
+                "give sports details",
+                "sports infrastructure",
+                "sports facilities",
+                "information about sports",
+                "Sports activities",
+                "please provide sports and games information"
+            ],
+            "responses": [
+                "Our college encourages all-round development of students and hence provides sports facilities in the campus. College faclited with large playground and well equiped sports rooms to play the sports like cricket, football, volleyball, etc. College also provides a Gymmnasim facility for the students. Our college also has a separate indoor game sections where various games like chess, carmon, table tennis can be played. For more details visit <a target=\"_blank\" href=\"#\" rel=\"noopener noreferrer\">extra-curricular-events</a>"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "salutaion",
+            "patterns": [
+                "okk",
+                "okie",
+                "nice work",
+                "well done",
+                "good job",
+                "thanks for the help",
+                "Thank You",
+                "its ok",
+                "Thanks",
+                "Good work",
+                "k",
+                "ok",
+                "okay"
+            ],
+            "responses": [
+                "I am glad I helped you, what else you want to know?",
+                "welcome, anything else i can assist you with?"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "task",
+            "patterns": [
+                "what can you do",
+                "what are the thing you can do",
+                "things you can do",
+                "what can u do for me",
+                "how u can help me",
+                "why i should use you"
+            ],
+            "responses": [
+                "I can assist you with a wide range of college-related queries including admissions, fee structures, course details, campus facilities, and event schedules. Just ask!"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "ragging",
+            "patterns": [
+                "ragging",
+                "is ragging practice active in college",
+                "does college have any antiragging facility",
+                "is there any ragging cases",
+                "is ragging done here",
+                "ragging against",
+                "antiragging facility",
+                "ragging juniors",
+                "ragging history",
+                "ragging incidents"
+            ],
+            "responses": [
+                "We have a **Zero Tolerance Policy** towards ragging. Our campus is completely ragging-free, monitored by an Anti-Ragging Committee. Any student found guilty will face severe disciplinary action including expulsion."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "cutoff",
+            "patterns": [
+                "cuttof",
+                "what is cutoff for the college",
+                "what is tihe general cutoff of the college",
+                "it cutoff",
+                "cs cutoff",
+                "entc cutoff",
+                "Mechanical cutoff",
+                "electrical cutoff",
+                "computer cutoff",
+                "artificial intelligence cutoff",
+                "aids cutoff",
+                "Information Technology cutoff"
+            ],
+            "responses": [
+                "**Previous Year Cutoffs (MHT-CET Percentile):**<br>- **Computer Engineering**: 97.18<br>- **IT**: 96.45<br>- **AI & DS**: 95.56<br>- **E&TC**: 93.89<br>- **Electrical**: 58.71<br>- **Mechanical**: 53.82<br><br><i>Note: Cutoffs vary every year based on the number of applicants.</i>"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "Steps to complete the admission",
+            "patterns": [
+                "steps",
+                "admission steps",
+                "what are the steps of admission process",
+                "admission process",
+                "step by step admission procedure",
+                "admission flowchart",
+                "admission procedure"
+            ],
+            "responses": [
+                "**Admission Process:**<br>1. **Registration**: Register for the Centralized Admission Process (CAP).<br>2. **Seat Acceptance**: Freeze/Slide/Float your allotted seat.<br>3. **Reporting**: Report to the institute for document verification.<br>4. **Fee Payment**: Pay the ad-hoc fees via the ERP portal.<br>5. **Confirmation**: Receive your admission letter and student ID.<br>6. **Orientation**: Join the department WhatsApp group and attend orientation."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "useful_chatbots",
+            "patterns": [
+                "what are other chatbots",
+                "examples of chatbots",
+                "useful real life chatbots",
+                "tell me about other ai bots",
+                "famous chatbots",
+                "real life chatbot examples"
+            ],
+            "responses": [
+                "Here are some useful real-life AI chatbots transforming the world:<br>1. **ChatGPT (OpenAI)**: Great for writing, coding, and general queries.<br>2. **Google Gemini**: Excellent for multimodal tasks and deeper research.<br>3. **Claude (Anthropic)**: Known for safety and large context handling.<br>4. **Perplexity AI**: great for real-time web search and citation.<br>5. **AdmissionBot (Me!)**: Specialized for helping you with our college admissions!"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "transportation",
+            "patterns": [
+                "bus facility",
+                "transportation",
+                "college bus",
+                "bus routes",
+                "how to reach college by bus",
+                "is there a bus service",
+                "shuttle service"
+            ],
+            "responses": [
+                "**Transportation Facility:**<br>We provide a fleet of 15 buses covering all major areas of Pune city.<br>- **Routes**: Kothrud, Hadapsar, Swargate, PCMC, and Vishrantwadi.<br>- **Fees**: \u20b925,000 per year.<br>- **Passes**: Can be collected from the transport office in the admin building."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "gym",
+            "patterns": [
+                "gym",
+                "gymnasium",
+                "fitness center",
+                "workout facility",
+                "is there a gym",
+                "gym fees"
+            ],
+            "responses": [
+                "Yes, we have a state-of-the-art **Gymnasium & Fitness Center**.<br>- **Equipment**: Modern cardio and strength training machines.<br>- **Trainer**: Certified trainers available 6 AM - 8 PM.<br>- **Access**: Free for hostel students; nominal monthly fee for day scholars."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "research",
+            "patterns": [
+                "research opportunities",
+                "research papers",
+                "phd",
+                "research center",
+                "innovation center",
+                "projects"
+            ],
+            "responses": [
+                "We strongly encourage research and innovation.<br>- **Research Grants**: Up to \u20b91 Lakh funding for student projects.<br>- **Publications**: Support for publishing in IEEE/Springer conferences.<br>- **Centers**: Dedicated labs for AI, IoT, and Robotics research.<br>- **Patents**: We have a dedicated IPR cell to help students file patents."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "scholarship_details",
+            "patterns": [
+                "scholarship details",
+                "mahadbt",
+                "ebc",
+                "fee waiver",
+                "tfws",
+                "documents for scholarship"
+            ],
+            "responses": [
+                "**Scholarship Details:**<br>1. **EBC (Open Category)**: 50% Tuition fee waiver if family income < \u20b98 LPA.<br>2. **SC/ST**: 100% Tuition & Development fee waiver.<br>3. **OBC/VJNT/SBC**: 50% Tuition fee waiver.<br>4. **TFWS**: 100% Tuition waiver for merit students (Cap Round only).<br><br><b>Portal:</b> maha-agradbt.gov.in"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "alumni",
+            "patterns": [
+                "alumni",
+                "famous students",
+                "who studied here",
+                "alumni network",
+                "old students"
+            ],
+            "responses": [
+                "Our alumni are working in top MNCs like Google, Microsoft, and Amazon. Some notable alumni include:<br>- **Mr. Rahul Deshmukh** (CEO, TechSol)<br>- **Ms. Priya Singh** (Data Scientist, Facebook)<br>- **Mr. Amit Patel** (Founder, StartupHub)<br>We have a strong Alumni Association that mentors current students."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "coding_culture",
+            "patterns": [
+                "coding culture",
+                "hackathons",
+                "coding competitions",
+                "programming clubs",
+                "is there a coding culture"
+            ],
+            "responses": [
+                "We have a vibrant coding culture!<br>- **Hackathons**: We host 'CodeFest' annually with prizes worth \u20b95 Lakhs.<br>- **Clubs**: Active ACM and CSI student chapters.<br>- **Platforms**: Regular contests on CodeChef and LeetCode promoted by faculty."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "hostel_rules",
+            "patterns": [
+                "hostel rules",
+                "curfew",
+                "hostel timings",
+                "rules for hostel",
+                "is hostel strict"
+            ],
+            "responses": [
+                "**Hostel Rules:**<br>- **Curfew**: 9:30 PM for all students.<br>- **Visitors**: Parents allowed on weekends (9 AM - 5 PM).<br>- **Discipline**: Zero tolerance for ragging or substance abuse.<br>- **Attendance**: Daily biometric attendance at 9:30 PM is mandatory."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "attendance",
+            "patterns": [
+                "attendance policy",
+                "minimum attendance",
+                "is attendance compulsory",
+                "attendance rules",
+                "75 percent attendance"
+            ],
+            "responses": [
+                "**Attendance Policy:**<br>As per university norms, **75% attendance** is mandatory for all theory and practical sessions. Students failing to meet this criteria may be detained from appearing in the final exams."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "exam_pattern",
+            "patterns": [
+                "exam pattern",
+                "marking scheme",
+                "internal marks",
+                "external marks",
+                "insem endsem",
+                "paper pattern"
+            ],
+            "responses": [
+                "**Exam Pattern (SPPU):**<br>- **In-Semester**: 30 Marks (Units 1 & 2)<br>- **End-Semester**: 70 Marks (Units 3, 4, 5, 6)<br>- **Term Work**: 25/50 Marks based on continuous assessment.<br>- **Practical/Oral**: External assessment."
+            ]
+        },
+        {
+            "tag": "kt_rules",
+            "patterns": [
+                "kt rules",
+                "kt allowed",
+                "backlog rules",
+                "year down",
+                "atokt",
+                "carry on",
+                "passing criteria"
+            ],
+            "responses": [
+                "**ATKT (Allowed To Keep Terms) Rules:**<br>1. To move from FE to SE, you must clear at least 50% of total credits of FE.<br>2. Same applies for SE to TE.<br>3. For BE, you must have cleared ALL subjects of FE and SE (100% clear).<br>4. Passing requires 40% in each head of passing separate."
+            ]
+        },
+        {
+            "tag": "cgpa_calculation",
+            "patterns": [
+                "how to calculate cgpa",
+                "sgpa to cgpa",
+                "grading system",
+                "pointer calculation",
+                "convert marks to pointer"
+            ],
+            "responses": [
+                "**CGPA Calculation:**<br>SGPA is calculated based on grade points earned in a semester.<br>`SGPA = \u03a3(Credit \u00d7 Grade Points) / \u03a3(Total Credits)`<br>CGPA is the average of SGPA over all semesters.<br>- **O Grade (90-100)**: 10 Points<br>- **A+ (80-89)**: 9 Points<br>- **A (70-79)**: 8 Points"
+            ]
+        },
+        {
+            "tag": "revaluation",
+            "patterns": [
+                "revaluation",
+                "photocopy",
+                "rechecking",
+                "paper checking",
+                "can i apply for reval",
+                "photocopy fees"
+            ],
+            "responses": [
+                "**Revaluation Process:**<br>1. Apply for a **Photocopy** of your answer sheet within 10 days of the result declaration (\u20b9300/subject).<br>2. Consult your subject teacher.<br>3. If marks can increase, apply for **Revaluation** (\u20b9500/subject).<br>4. Results are usually declared within 45 days."
+            ]
+        },
+        {
+            "tag": "labs_computer",
+            "patterns": [
+                "Computer labs",
+                "labs in Computer",
+                "facilities in Computer department",
+                "Computer infrastructure"
+            ],
+            "responses": [
+                "**Computer Department Labs:**<br>We have specialized labs including:<br>- High-Performance Computing Lab<br>- Computer Project Lab<br>- Software Development Center<br>- Sponsored Research Lab.<br>All labs are equipped with i7 workstations and high-speed internet."
+            ]
+        },
+        {
+            "tag": "labs_it",
+            "patterns": [
+                "IT labs",
+                "labs in IT",
+                "facilities in IT department",
+                "IT infrastructure"
+            ],
+            "responses": [
+                "**IT Department Labs:**<br>We have specialized labs including:<br>- High-Performance Computing Lab<br>- IT Project Lab<br>- Software Development Center<br>- Sponsored Research Lab.<br>All labs are equipped with i7 workstations and high-speed internet."
+            ]
+        },
+        {
+            "tag": "labs_entc",
+            "patterns": [
+                "EnTC labs",
+                "labs in EnTC",
+                "facilities in EnTC department",
+                "EnTC infrastructure"
+            ],
+            "responses": [
+                "**EnTC Department Labs:**<br>We have specialized labs including:<br>- High-Performance Computing Lab<br>- EnTC Project Lab<br>- Software Development Center<br>- Sponsored Research Lab.<br>All labs are equipped with i7 workstations and high-speed internet."
+            ]
+        },
+        {
+            "tag": "labs_mechanical",
+            "patterns": [
+                "Mechanical labs",
+                "labs in Mechanical",
+                "facilities in Mechanical department",
+                "Mechanical infrastructure"
+            ],
+            "responses": [
+                "**Mechanical Department Labs:**<br>We have specialized labs including:<br>- High-Performance Computing Lab<br>- Mechanical Project Lab<br>- Software Development Center<br>- Sponsored Research Lab.<br>All labs are equipped with i7 workstations and high-speed internet."
+            ]
+        },
+        {
+            "tag": "labs_electrical",
+            "patterns": [
+                "Electrical labs",
+                "labs in Electrical",
+                "facilities in Electrical department",
+                "Electrical infrastructure"
+            ],
+            "responses": [
+                "**Electrical Department Labs:**<br>We have specialized labs including:<br>- High-Performance Computing Lab<br>- Electrical Project Lab<br>- Software Development Center<br>- Sponsored Research Lab.<br>All labs are equipped with i7 workstations and high-speed internet."
+            ]
+        },
+        {
+            "tag": "labs_civil",
+            "patterns": [
+                "Civil labs",
+                "labs in Civil",
+                "facilities in Civil department",
+                "Civil infrastructure"
+            ],
+            "responses": [
+                "**Civil Department Labs:**<br>We have specialized labs including:<br>- High-Performance Computing Lab<br>- Civil Project Lab<br>- Software Development Center<br>- Sponsored Research Lab.<br>All labs are equipped with i7 workstations and high-speed internet."
+            ]
+        },
+        {
+            "tag": "labs_aids",
+            "patterns": [
+                "AI&DS labs",
+                "labs in AI&DS",
+                "facilities in AI&DS department",
+                "AI&DS infrastructure"
+            ],
+            "responses": [
+                "**AI&DS Department Labs:**<br>We have specialized labs including:<br>- High-Performance Computing Lab<br>- AI&DS Project Lab<br>- Software Development Center<br>- Sponsored Research Lab.<br>All labs are equipped with i7 workstations and high-speed internet."
+            ]
+        },
+        {
+            "tag": "wifi_details",
+            "patterns": [
+                "wifi password",
+                "wifi speed",
+                "internet access",
+                "how to connect wifi",
+                "is there wifi",
+                "lan connection"
+            ],
+            "responses": [
+                "**Campus WiFi:**<br>- **SSID**: TVIT_Student / TVIT_Secure<br>- **Speed**: 1 Gbps Leased Line.<br>- **Login**: Use your ERP ID and Password.<br>- **Coverage**: Available in all classrooms, libraries, hostels, and canteen."
+            ]
+        },
+        {
+            "tag": "parking",
+            "patterns": [
+                "parking",
+                "bike parking",
+                "car parking",
+                "parking charges",
+                "vehicle rules",
+                "where to park"
+            ],
+            "responses": [
+                "**Parking Facility:**<br>- **2-Wheeler**: Ample covered parking near Gate 2. (Free for students)<br>- **4-Wheeler**: Limited parking near the sports ground.<br>- **Rules**: Helmet is mandatory. Speed limit 20 kmph inside campus."
+            ]
+        },
+        {
+            "tag": "canteen_menu_breakfast",
+            "patterns": [
+                "breakfast menu",
+                "what is for breakfast",
+                "morning snacks",
+                "poha",
+                "idli",
+                "breakfast timings"
+            ],
+            "responses": [
+                "**Breakfast Menu (7:30 AM - 10:30 AM):**<br>- Poha / Upma: \u20b920<br>- Idli Sambar: \u20b930<br>- Medu Vada: \u20b935<br>- Misal Pav: \u20b945<br>- Tea/Coffee: \u20b910"
+            ]
+        },
+        {
+            "tag": "canteen_menu_lunch",
+            "patterns": [
+                "lunch menu",
+                "thali price",
+                "what is for lunch",
+                "veg thali",
+                "non veg",
+                "lunch timings"
+            ],
+            "responses": [
+                "**Lunch Menu (12:00 PM - 2:30 PM):**<br>- **Veg Thali**: \u20b960 (2 Roti, 2 Sabzi, Dal, Rice, Salad)<br>- **Schezwan Fried Rice**: \u20b970<br>- **Paneer Butter Masala**: \u20b990<br>- **Mini Meal**: \u20b940"
+            ]
+        },
+        {
+            "tag": "bonafide",
+            "patterns": [
+                "bonafide certificate",
+                "how to get bonafide",
+                "address proof for passport",
+                "apply for bonafide"
+            ],
+            "responses": [
+                "**Bonafide Certificate:**<br>1. Login to **Student ERP**.<br>2. Go to 'Documents' -> 'Request Bonafide'.<br>3. Select reason (Bus Pass, Passport, Education Loan).<br>4. Collect hard copy from **Admin Office Window 4** after 48 hours."
+            ]
+        },
+        {
+            "tag": "transcripts",
+            "patterns": [
+                "transcripts",
+                "higher studies document",
+                "apply for transcripts",
+                "university transcripts"
+            ],
+            "responses": [
+                "**Transcripts:**<br>Required for MS/M.Tech abroad.<br>1. Submit 'Transcript Application Form' at Student Section.<br>2. Fee: \u20b91000 for first set, \u20b9300 for additional sets.<br>3. Processing Time: 15-20 days."
+            ]
+        },
+        {
+            "tag": "lc_process",
+            "patterns": [
+                "leaving certificate",
+                "lc",
+                "college leaving certificate",
+                "transfer certificate",
+                "tc",
+                "withdrawal"
+            ],
+            "responses": [
+                "**Leaving Certificate (LC):**<br>Issued only after completion of course or cancellation of admission.<br>1. Submit 'No Dues' form from all depts (Library, Lab, Accounts).<br>2. Submit original ID card.<br>3. Collect LC from Admin Section within 7 days."
+            ]
+        },
+        {
+            "tag": "railway_concession",
+            "patterns": [
+                "railway concession",
+                "train pass",
+                "local train pass",
+                "student pass",
+                "concession form"
+            ],
+            "responses": [
+                "**Railway Concession:**<br>Available for local trains (Pune-Lonavala) and long journeys (vacation).<br>- **Eligibility**: Age below 25 years.<br>- **Process**: Fill form at Office Window 2 -> Verify DOB -> Collect Pass Certificate.<br>- **Note**: Only for Sleeper/Second Class."
+            ]
+        },
+        {
+            "tag": "id_card",
+            "patterns": [
+                "lost id card",
+                "id card invalid",
+                "new id card",
+                "identity card",
+                "not working"
+            ],
+            "responses": [
+                "**ID Card Issues:**<br>- **Lost Card**: Report immediately to Admin. Fine \u20b9500 for duplicate card.<br>- **Damaged/Not Working**: Replacement fee \u20b9200.<br>- **Validity**: Valid for 4 years. Carry it every day."
+            ]
+        },
+        {
+            "tag": "placement_criteria",
+            "patterns": [
+                "placement criteria",
+                "eligibility for placement",
+                "company criteria",
+                "60 percent criteria",
+                "allowed for placement"
+            ],
+            "responses": [
+                "**General Placement Criteria:**<br>- **SSC/HSC**: 60% and above.<br>- **Engineering Agg**: 6.75 CGPA and above (no active backlogs).<br>- **Premium Companies**: 7.5 CGPA+.<br>- **Attendance**: 75% in T&P sessions is mandatory."
+            ]
+        },
+        {
+            "tag": "internship_rules",
+            "patterns": [
+                "internship",
+                "internship compulsory",
+                "can i do internship",
+                "summer internship",
+                "semester long internship"
+            ],
+            "responses": [
+                "**Internship Policy:**<br>- **Duration**: Minimum 4-6 weeks after TE (Summer).<br>- **Compulsory?**: Yes, as per 2019 Pattern.<br>- **Semester Long**: Allowed in Final Year (Sem 8) if placed in a company.<br>- **Credits**: Internships carry audit course credits."
+            ]
+        },
+        {
+            "tag": "print_shop",
+            "patterns": [
+                "xerox",
+                "print shop",
+                "stationery",
+                "where to print",
+                "photocopy shop",
+                "binding"
+            ],
+            "responses": [
+                "**College Stationery & Print Shop:**<br>- **Location**: Next to Canteen.<br>- **Services**: B/W Print (\u20b92), Color Print (\u20b910), Spiral Binding, Project Report Printing (Golden Emboss).<br>- **Timings**: 9 AM - 6 PM."
+            ]
+        },
+        {
+            "tag": "bank_atm",
+            "patterns": [
+                "atm",
+                "bank",
+                "is there an atm",
+                "withdraw money",
+                "nearest atm"
+            ],
+            "responses": [
+                "**Bank & ATM:**<br>- **ATM**: Axis Bank ATM located at the Main Gate (24/7).<br>- **Bank Branch**: SBI Branch is 500m from college campus."
+            ]
+        },
+        {
+            "tag": "women_grievance",
+            "patterns": [
+                "women grievance",
+                "sexual harassment",
+                "women safety",
+                "complaint cell",
+                "internal complaints committee",
+                "icc"
+            ],
+            "responses": [
+                "**Internal Complaints Committee (ICC):**<br>- Dedicated to the safety and grievance redressal of female students/staff.<br>- **Contact**: chairperson.icc@tvit.edu.in<br>- **Helpline**: +91-99999-88888 (Confidential).<br>- Boxes are placed in the Girls Common Room for anonymous complaints."
+            ]
+        },
+        {
+            "tag": "tech_fest",
+            "patterns": [
+                "tech fest",
+                "technical event",
+                "annual tech fest",
+                "techno",
+                "project exhibition"
+            ],
+            "responses": [
+                "**'INNOVISION' - Annual Techfest:**<br>Held in February every year.<br>- **Events**: RoboWars, Hackathon, CodeChef, Bridge Making, Drone Racing.<br>- **Footfall**: 5000+ students from across the state.<br>- **Prizes**: Winner gets \u20b950,000 cash prize."
+            ]
+        },
+        {
+            "tag": "cultural_fest",
+            "patterns": [
+                "cultural fest",
+                "gathering",
+                "annual function",
+                "dance",
+                "drama",
+                "days",
+                "freshers"
+            ],
+            "responses": [
+                "**'AARAMBH' - Cultural Fest:**<br>Held in January.<br>- **Days**: Traditional Day, Bollywood Day, Mismatch Day.<br>- **Events**: Battle of Bands, Fashion Show, Group Dance, Drama.<br>- **Concert**: Final night usually features a celebrity DJ/Band."
+            ]
+        },
+        {
+            "tag": "cs_dept_details",
+            "patterns": [
+                "computer department",
+                "cs dept info",
+                "about computer engineering",
+                "cod hod",
+                "cs faculty"
+            ],
+            "responses": [
+                "**Computer Engineering Department:**<br>- **HOD**: Dr. Anita Desai (PhD, AI/ML)<br>- **Intake**: 180 Seats<br>- **Key Labs**: AI/ML Lab, Cloud Computing Lab, Cyber Security Center.<br>- **Achievements**: 98% Placement consecutively for last 3 years.<br>- **Student Chapter**: CSI & ACM."
+            ]
+        },
+        {
+            "tag": "it_dept_details",
+            "patterns": [
+                "it department",
+                "information technology info",
+                "about it engineering",
+                "it hod",
+                "it faculty"
+            ],
+            "responses": [
+                "**Information Technology Department:**<br>- **HOD**: Dr. Rajesh Sharma (PhD, Data Science)<br>- **Intake**: 120 Seats<br>- **Key Labs**: IoT Lab, Web Tech Lab, Blockchain Studio.<br>- **Focus Areas**: Full Stack Development, Data Analytics.<br>- **Student Chapter**: ITSA (IT Students Association)."
+            ]
+        },
+        {
+            "tag": "entc_dept_details",
+            "patterns": [
+                "entc department",
+                "electronics and telecommunication",
+                "about entc",
+                "entc hod",
+                "entc faculty"
+            ],
+            "responses": [
+                "**E&TC Department:**<br>- **HOD**: Dr. S. K. Patil (PhD, VLSI)<br>- **Intake**: 120 Seats<br>- **Key Labs**: VLSI Design, Embedded Systems, Robotics & Automation.<br>- ** Highlights**: Winners of National Robotics Championship 2024.<br>- **Student Chapter**: IETE."
+            ]
+        },
+        {
+            "tag": "mech_dept_details",
+            "patterns": [
+                "mechanical department",
+                "mech info",
+                "about mechanical engineering",
+                "mech hod",
+                "mech faculty"
+            ],
+            "responses": [
+                "**Mechanical Engineering Department:**<br>- **HOD**: Dr. V. M. Kulkarni (PhD, Thermal)<br>- **Intake**: 120 Seats<br>- **Key Labs**: CAD/CAM, Mechatronics, automobile Engine Testing.<br>- **Events**: SAE BAJA, Go-Kart Championship participation.<br>- **Student Chapter**: MESA."
+            ]
+        },
+        {
+            "tag": "gdsc_club",
+            "patterns": [
+                "gdsc",
+                "google developer student club",
+                "join gdsc",
+                "coding club",
+                "google club"
+            ],
+            "responses": [
+                "**Google Developer Student Club (GDSC):**<br>- **Focus**: Android, Web, Cloud (GCP), AI/ML.<br>- **Activities**: Study Jams, Hackathons, 'Solution Challenge'.<br>- **How to Join**: Recruitment drive held in August every year.<br>- **Lead**: Changes annually (Check notice board)."
+            ]
+        },
+        {
+            "tag": "acm_chapter",
+            "patterns": [
+                "acm",
+                "acm student chapter",
+                "coding competition club",
+                "join acm",
+                "computing machinery"
+            ],
+            "responses": [
+                "**ACM Student Chapter:**<br>- **Focus**: Competitive Programming, Algorithms, Research.<br>- **Events**: 'CodeWars', 'Algothon', Research Paper Writing Workshops.<br>- **Membership Fee**: \u20b9500/year (Includes Global ACM Membership benefits)."
+            ]
+        },
+        {
+            "tag": "nss_unit",
+            "patterns": [
+                "nss",
+                "social service",
+                "national service scheme",
+                "join nss",
+                "social work club"
+            ],
+            "responses": [
+                "**National Service Scheme (NSS):**<br>- **Motto**: 'Not Me But You'.<br>- **Activities**: Blood Donation Camps, Tree Plantation, Village Adoption (7-day residential camp).<br>- **Benefit**: 2 Extra Credits in mark sheet upon 2-year completion."
+            ]
+        },
+        {
+            "tag": "ecell",
+            "patterns": [
+                "ecell",
+                "entrepreneurship cell",
+                "startup club",
+                "business club",
+                "incubation support"
+            ],
+            "responses": [
+                "**Entrepreneurship Cell (E-Cell):**<br>- **Goal**: Fostering startup culture.<br>- **Events**: 'E-Summit', 'Pitch Perfect' (Idea competition).<br>- **Support**: Mentorship from alumni entrepreneurs, seed funding assistance for viable ideas."
+            ]
+        },
+        {
+            "tag": "gate_preparation",
+            "patterns": [
+                "gate exam",
+                "gate preparation",
+                "higher studies support",
+                "mtech guidance",
+                "gate classes"
+            ],
+            "responses": [
+                "**GATE Guidance:**<br>- Faculty conducts extra sessions for GATE aspirants on weekends.<br>- **Top Rankers**: Last year 5 students secured AIR under 1000.<br>- **Library**: Dedicated section for GATE/IES preparation books."
+            ]
+        },
+        {
+            "tag": "gre_toefl_support",
+            "patterns": [
+                "gre",
+                "toefl",
+                "study abroad",
+                "ms in us",
+                "recommendation letter",
+                "lor"
+            ],
+            "responses": [
+                "**Study Abroad Support:**<br>- **LORs**: Professors provide Letter of Recommendation (LOR) for students with good academic standing.<br>- **Counseling**: The International Relations Office helps with university selection and SOP writing."
+            ]
+        },
+        {
+            "tag": "library_rules",
+            "patterns": [
+                "library rules",
+                "book return",
+                "fine for late book",
+                "how many books issue",
+                "library card"
+            ],
+            "responses": [
+                "**Library Rules:**<br>- **Issue Limit**: 3 Books for 15 days.<br>- **Fine**: \u20b92 per day per book after due date.<br>- **Book Bank**: Available for SC/ST students (Set of books for full semester).<br>- **Digital Library**: Access IEEE, Springer, ScienceDirect papers via college IP."
+            ]
+        },
+        {
+            "tag": "medical_emergency",
+            "patterns": [
+                "medical emergency",
+                "first aid",
+                "doctor on campus",
+                "sick room",
+                "ambulance"
+            ],
+            "responses": [
+                "**Medical Facilities:**<br>- **Sick Room**: Available in Building A, Ground Floor.<br>- **Doctor**: Visiting doctor available 12 PM - 2 PM.<br>- **Emergency**: Tie-up with 'Ruby Hall Clinic' (Ambulance available on call).<br>- **First Aid**: Kits available in all Department Offices and Hostels."
+            ]
+        },
+        {
+            "tag": "counseling",
+            "patterns": [
+                "counseling",
+                "mental health",
+                "stressed",
+                "depression help",
+                "talk to someone"
+            ],
+            "responses": [
+                "**Student Counseling Cell:**<br>We care about your mental health.<br>- **Counselor**: Mrs. R. Deshpande (Psychologist).<br>- **Timings**: Mon/Wed/Fri (3 PM - 5 PM).<br>- **Location**: Student Activity Center, Room 102.<br>- **Status**: Strictly Confidential."
+            ]
+        },
+        {
+            "tag": "lost_and_found",
+            "patterns": [
+                "lost and found",
+                "lost my bag",
+                "found a phone",
+                "where to submit lost items"
+            ],
+            "responses": [
+                "**Lost & Found Section:**<br>- Located at the **Security Office** (Main Gate).<br>- If you find an item, please deposit it there.<br>- Unclaimed items are donated/disposed of after 6 months."
+            ]
+        },
+        {
+            "tag": "stationery_shops_nearby",
+            "patterns": [
+                "stationery shop nearby",
+                "where to buy journals",
+                "assignments pages",
+                "nearest shop"
+            ],
+            "responses": [
+                "**Nearby Stationery:**<br>1. **College Store**: Inside campus (Canteen building).<br>2. **Patil Stationery**: Just outside Gate 1.<br>3. **Students Corner**: 200m towards the bus stop (Offers discount on bulk assignment items)."
+            ]
+        },
+        {
+            "tag": "food_spots_nearby",
+            "patterns": [
+                "food outside college",
+                "nearby hotels",
+                "places to eat",
+                "coffee shop nearby",
+                "hangout spots"
+            ],
+            "responses": [
+                "**Popular Hangout Spots:**<br>1. **Cafe Durga**: Famous for Cold Coffee (5 min walk).<br>2. **Anna's Mess**: Affordable home-style meals.<br>3. **Food Truck Lane**: Behind the IT Park (Great for evening snacks)."
+            ]
+        },
+        {
+            "tag": "remedial_classes",
+            "patterns": [
+                "remedial classes",
+                "weak student support",
+                "extra lectures",
+                "failed in unit test",
+                "improvement lectures"
+            ],
+            "responses": [
+                "**Remedial Classes:**<br>- Conducted for students scoring less than 40% in Unit Tests.<br>- **Focus**: Important concepts and previous year question papers.<br>- **Timing**: 4:00 PM - 5:00 PM (Post college hours)."
+            ]
+        },
+        {
+            "tag": "mentor_mentee",
+            "patterns": [
+                "mentor system",
+                "who is my mentor",
+                "what is guardian faculty member",
+                "gfm",
+                "teacher guardian"
+            ],
+            "responses": [
+                "**Teacher Guardian (TG) System:**<br>- Every student is assigned a **Teacher Guardian (TG)**.<br>- **Ratio**: 1 Teacher for 20 Students.<br>- **Role**: Discuss academic progress, personal issues, and attendance monitoring.<br>- **Meeting**: Once every fortnight."
+            ]
+        },
+        {
+            "tag": "why_join",
+            "patterns": [
+                "why should i take admission",
+                "amhi admission ka gheya",
+                "why should we take admission",
+                "why join this college",
+                "benefits of joining",
+                "best things about college",
+                "reasons to join",
+                "why tvit",
+                "specialty of college"
+            ],
+            "responses": [
+                "**Why Choose TVIT?** \ud83c\udf1f<br>1. **Top Placements**: Consistent 95% placement record with highest package \u20b928 LPA.<br>2. **Innovation**: Dedicated Innovation & Incubation Center (FMCIII) for startups.<br>3. **Faculty**: Experienced PhD holders from IITs and NITs.<br>4. **Holistic Growth**: Vibrant club culture (GDSC, ACM, NSS) and sports facilities.<br>5. **Infrastructure**: 50-acre lush green campus with modern labs and smart classrooms."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "general_faculty",
+            "patterns": [
+                "who are the faculty",
+                "faculty members",
+                "teaching staff",
+                "professors",
+                "teachers",
+                "faculty info",
+                "faculty list"
+            ],
+            "responses": [
+                "**Our Faculty:**<br>TVIT prides itself on having a highly qualified teaching staff.<br>- **Student-Teacher Ratio**: 1:15<br>- **Qualification**: 70% of our faculty hold PhDs from premier institutes.<br>- **Experience**: Average teaching experience of 10+ years.<br>For department-specific HODs, please ask about 'IT HOD', 'Computer HOD', etc."
+            ],
+            "context_set": ""
+        }
+    ]
+}
