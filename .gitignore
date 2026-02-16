@@ -1,6 +1,112 @@
-venv/
+# ==========================================
+# Python
+# ==========================================
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
 .env
+.env.local
+.env.*.local
+*.key
+*.pem
+secrets.json
+
+# ==========================================
+# Logs
+# ==========================================
+*.log
+logs/
 backend.log
+access.log
+error.log
+*.log.*
+
+# ==========================================
+# Vector Database
+# ==========================================
+# Keep chroma_db structure but might want to ignore in some cases
+# chroma_db/
+
+# ==========================================
+# IDE & Editors
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
 .DS_Store
+Thumbs.db
+
+# ==========================================
+# Testing
+# ==========================================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# ==========================================
+# OS Files
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ==========================================
+# Backup Files
+# ==========================================
+*.backup
+*.bak
+*.old
+*~
+
+# ==========================================
+# Temporary Files
+# ==========================================
+tmp/
+temp/
+*.tmp
+*.cache
+
+# ==========================================
+# Documentation Build
+# ==========================================
+docs/_build/
+site/
+
+# ==========================================
+# Deployment
+# ==========================================
+*.zip
+*.tar.gz
