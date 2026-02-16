@@ -5,4 +5,7 @@ python-dotenv
 requests
 flask-limiter
 gunicorn
-google-genai  
+google-genai
+chromadb
+sentence-transformers
+torch
