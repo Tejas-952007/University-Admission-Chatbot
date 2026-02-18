@@ -155,7 +155,7 @@
                 "tell something about college "
             ],
             "responses": [
-                "TechVision Institute of Technology (TVIT) is a premier engineering institute located in the heart of Pune's IT hub. We are renowned for our hands-on curriculum and 95% placement record. We offer B.Tech degrees in Computer Science, AI & DS, Information Technology, and Electronics. Our 50-acre diverse campus includes state-of-the-art labs, a dedicated Innovation Center, and a vibrant student community. We are affiliated with SPPU and accredited with an 'A+' grade."
+                "TechVision Institute of Technology (TVIT) is a premier engineering institute located in the heart of Pune's IT hub. We are renowned for our hands-on curriculum and 95% placement record. We offer B.Tech degrees in 6 branches: Information Technology, Computer Engineering, Mechanical Engineering, Electrical Engineering, Electronics & Telecommunication Engineering, and Artificial Intelligence & Data Science. Our 50-acre campus includes state-of-the-art labs, a dedicated Innovation Center, and a vibrant student community. We are affiliated with SPPU and accredited with an 'A+' grade."
             ]
         },
         {
@@ -346,6 +346,7 @@
                 "information on fee",
                 "tell me the fee",
                 "college fee",
+                "university fee",
                 "fee per semester",
                 "what is the fee of each semester",
                 "what is the fees of each year",
@@ -356,8 +357,20 @@
                 "fees",
                 "about the fees",
                 "tell me something about the fees",
-                "What is the fees of hostel",
-                "how much is the fees",
+                "approximate fee",
+                "approximate fees",
+                "fee structure",
+                "total fee",
+                "total fees",
+                "annual fee",
+                "yearly fee",
+                "how much fee",
+                "how much does it cost",
+                "cost of studying",
+                "tuition fee",
+                "tuition fees",
+                "fee details",
+                "fee information",
                 "hostel fees",
                 "fees for AC room",
                 "fees for non-AC room",
@@ -367,7 +380,7 @@
                 "fees for non-Ac room for boys"
             ],
             "responses": [
-                "**Fee Structure (2025-26):**<br>- **Tuition Fee**: ₹1,15,000 / year<br>- **Development Fee**: ₹12,000 / year<br>- **Exam Fee**: ₹3,000 / year<br><br><b>Total**: ₹1,30,000 per year.<br><i>(Fees are subject to state regulations)</i>"
+                "**Fee Structure (2025-26):**<br>- **Tuition Fee**: ₹1,15,000 / year<br>- **Development Fee**: ₹12,000 / year<br>- **Exam Fee**: ₹3,000 / year<br><br>**Total: ₹1,30,000 per year** (approx.)<br><i>(Reserved category fees as per Govt. norms. Fees subject to state regulations.)</i><br><br>**Hostel Fee**: ₹95,000/year (includes mess)<br><br>For scholarships, ask me about 'scholarship'."
             ],
             "context_set": ""
         },
@@ -523,6 +536,55 @@
             "context_set": ""
         },
         {
+            "tag": "labs",
+            "patterns": [
+                "computer lab",
+                "computer labs",
+                "how many labs",
+                "lab capacity",
+                "lab facilities",
+                "lab facility",
+                "how many computers",
+                "number of computers",
+                "computers available",
+                "computer condition",
+                "condition of computers",
+                "lab condition",
+                "computers in lab",
+                "computers in college",
+                "how many computer lab",
+                "how many computer labs",
+                "what about computer condition",
+                "computer lab capacity",
+                "computers available in lab",
+                "lab details",
+                "tell me about labs",
+                "about labs",
+                "it lab",
+                "cs lab",
+                "computer science lab",
+                "information technology lab",
+                "programming lab",
+                "coding lab",
+                "software lab",
+                "hardware lab",
+                "networking lab",
+                "electronics lab",
+                "mechanical lab",
+                "electrical lab",
+                "lab infrastructure",
+                "lab equipment",
+                "lab specification",
+                "lab specs",
+                "what labs are available",
+                "which labs are there"
+            ],
+            "responses": [
+                "**Computer Lab Facilities at TVIT:**<br><br>🖥️ **Total Labs**: 8 fully equipped computer labs<br>💻 **Computers per Lab**: 40 high-spec PCs<br>📊 **Total Computers**: 320 computers across all labs<br><br>**Computer Specifications:**<br>- Processor: Intel Core i5 / i7 (12th Gen)<br>- RAM: 16 GB DDR4<br>- Storage: 512 GB SSD<br>- OS: Windows 11 + Ubuntu (Dual Boot)<br>- Display: 22\" Full HD monitors<br><br>**Department-wise Labs:**<br>- 🔵 IT & CS Labs (3 labs) — Programming, DBMS, Networking<br>- 🟢 AI & DS Lab (1 lab) — GPU workstations for ML/DL<br>- 🟡 ENTC Lab (1 lab) — Embedded systems, PCB design<br>- 🔴 Mechanical CAD Lab (1 lab) — AutoCAD, SolidWorks<br>- ⚡ Electrical Lab (1 lab) — Simulation & circuit design<br>- 🌐 Networking Lab (1 lab) — Cisco routers, switches<br><br>**Software Available:**<br>MATLAB, AutoCAD, VS Code, Eclipse, Android Studio, Cisco Packet Tracer, Python, Java, MySQL<br><br>**Condition**: All labs are fully AC, maintained regularly, with 1 Gbps internet (Wi-Fi + LAN)."
+            ],
+            "context_set": ""
+        },
+        {
             "tag": "infrastructure",
             "patterns": [
                 "how is college infrastructure",
@@ -647,13 +709,31 @@
             "tag": "scholarship",
             "patterns": [
                 "scholarship",
+                "scholarships",
+                "scholership",
+                "scholerships",
+                "scolarship",
+                "scolarships",
+                "scholarshp",
+                "schloreship",
+                "scholorship",
                 "Is scholarship available",
                 "scholarship engineering",
                 "available scholarships",
-                "list of scholarship"
+                "list of scholarship",
+                "tell me about scholarship",
+                "scholarship details",
+                "scholarship information",
+                "how to get scholarship",
+                "merit scholarship",
+                "government scholarship",
+                "fee waiver",
+                "financial aid",
+                "any scholarship",
+                "scholarship for engineering"
             ],
             "responses": [
-                "Many government and private scholarships are supported by our university. For details and updates, please visit the official scholarship portal or contact the administration office."
+                "**Scholarships Available at TVIT (2025-26):**<br><br>🏆 **TVIT Merit Scholarship**<br>- Eligibility: Top 10% of students (based on 12th marks / semester GPA)<br>- Benefit: 50% tuition fee waiver (saves ~₹57,500/year)<br><br>🔬 **Dr. Kalam Research Grant**<br>- Eligibility: Students with research projects / publications<br>- Benefit: ₹25,000/year<br><br>🏛️ **Government Scholarships** (Maharashtra)<br>- EBC (Economically Backward Class): Full tuition waiver<br>- OBC/SC/ST: As per Govt. norms (DTE Maharashtra)<br>- Minority Scholarship: Available for eligible students<br><br>📋 **How to Apply:**<br>1. Visit the Scholarship Cell (MB207)<br>2. Submit income certificate + marksheets<br>3. Apply online at mahaeschol.maharashtra.gov.in<br><br>📞 Contact: admissions@tvit.edu.in | +91-98765-43210"
             ],
             "context_set": ""
         },

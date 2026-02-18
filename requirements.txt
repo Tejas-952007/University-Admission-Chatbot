@@ -1,8 +1,34 @@
+# =============================================================================
+#  Python Dependencies — TVIT Admission Chatbot
+#
+#  Install all dependencies with:
+#      pip install -r requirements.txt
+# =============================================================================
+
+# Web framework — runs the HTTP server that handles chat requests
 flask
+
+# Allows the browser (frontend) to talk to this backend from any origin
 flask-cors
-openai
+
+# Reads API keys and settings from the .env file
 python-dotenv
+
+# Makes HTTP calls to external APIs (ScaleDown, etc.)
 requests
+
+# Prevents spam by limiting how many messages a user can send per minute
 flask-limiter
+
+# Production-grade web server (use instead of Flask's built-in server for deployment)
 gunicorn
-google-genai  
+
+# Google Gemini AI client — generates natural language answers
+google-genai
+
+# OpenAI client — optional, used only in scaledown_demo.py workflow demo
+openai
+
+# ScaleDown AI Python SDK — optional, for token compression
+# The chatbot also works with ScaleDown via REST API (no SDK needed)
+scaledown
