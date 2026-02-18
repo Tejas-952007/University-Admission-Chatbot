@@ -80,44 +80,29 @@ This approach is called **RAG (Retrieval-Augmented Generation)** — the same te
 
 ---
 
-## 🏗️ Architecture
+## 🏗️ System Architecture
 
-```
-Student types a question
-         │
-         ▼
-┌─────────────────────────────────────────────────────────┐
-│  STEP 1: Search Local Knowledge Base                    │
-│  → Fast keyword + fuzzy matching (handles typos too!)   │
-│  → Confident match found → answer instantly ✅          │
-│  → ⚡ instant | 🌿 100% tokens saved                    │
-└──────────────────────────┬──────────────────────────────┘
-                           │ (no confident local match)
-                           ▼
-┌─────────────────────────────────────────────────────────┐
-│  STEP 2: Filter Knowledge Base                          │
-│  → Remove topics not related to the question            │
-│  → e.g., asking about fees → remove sports/clubs info   │
-│  → Reduces 40+ intents down to 3–5 relevant ones        │
-└──────────────────────────┬──────────────────────────────┘
-                           │
-                           ▼
-┌─────────────────────────────────────────────────────────┐
-│  STEP 3: ScaleDown AI Compression (Optional)            │
-│  → Further reduce text at the word/sentence level       │
-│  → Typical savings: 40–70% fewer tokens                 │
-└──────────────────────────┬──────────────────────────────┘
-                           │
-                           ▼
-┌─────────────────────────────────────────────────────────┐
-│  STEP 4: Google Gemini AI                               │
-│  → Receives compressed context + student's question     │
-│  → Generates a natural, friendly, formatted answer      │
-└──────────────────────────┬──────────────────────────────┘
-                           │
-                           ▼
-              Answer displayed in the chat UI
-```
+### Diagram 1 — Full System Flow
+
+[![System Architecture](https://mermaid.ink/img/pako:eNqdlFtv2kAQhf_KiLwkakxMuKRBbSQuhRhIggJ9slG12OPgsp6luwuEQv571xcilLYqqZ-84_3O2TM78rbgiwALdSiEXKz9GZMaxm2PwDyNU3eklwGShgsYMmleJmdgWTe78WaBChj8WKLSkaAdNN3WjGlwSKMMmY8eRRTgc3GmYz7J5JopOnwYjeHCGOkdtNwOZ2oOTebPkQKP2GJRXGzy_a1kP7S3I2TSn8FA-Ix71Cex5hg8oaGUsZnv19-mZl38rgS9ZHw79Rv5QiLcfIZK0faoJSiM0kR3TPuzHXw5dR1SmplKg9QapUd2rMCCkm3DAqWf7NXCHE-BYisMJme_q3_KxO8F-K_6cabfcTsRNz2BftOjR4zFCiGSEjmuEs_I9Iu08qhifzA2ULaq-1rehU7ahe52ZNJjW6wJGo5H4-RE0BLxQqJS0WvmbnqqxtABtmIRZ1OOO7h1D-Chk7Q5KqqkFJhS8XnzM_G3rt4EBonB0k-ud_JWfEkH8o77VSGEaUwM0qBMWdE-wG0aoOd2hXjiCF2MI4rSEE_pq3VZrFqhmYOZR10klEyb2SKml5JxYOml5FJOJpUtetk4yShmcgOxmWIOoTmU2kHf7TDOp2aq4C6pH1jZmVUu2E8FB-aOyHg9oloIUjg5MIBBthikbr3Rw71pS7bNDH32TemNCdZIWsDrJ5WwUsPquS-4kPWTMAzPlZamn3UShIfAlxwo1Vi5wo4AbnPARlbF6yOAXg6E1Wu0p0cA_RzAsGKeI4D2PgNeXpf_5HBSK9dqYemQ6f6TyQIeMp3_8GnlTLl0iR9LR4RpvhcYvPcGnf2MXFWrtb_dYOEcCjHKmEWB-S9vC3qGcfqHDpicF15efgGFuN2Z?type=png)](https://mermaid.live/edit#pako:eNqdlFtv2kAQhf_KiLwkakxMuKRBbSQuhRhIggJ9slG12OPgsp6luwuEQv571xcilLYqqZ-84_3O2TM78rbgiwALdSiEXKz9GZMaxm2PwDyNU3eklwGShgsYMmleJmdgWTe78WaBChj8WKLSkaAdNN3WjGlwSKMMmY8eRRTgc3GmYz7J5JopOnwYjeHCGOkdtNwOZ2oOTebPkQKP2GJRXGzy_a1kP7S3I2TSn8FA-Ix71Cex5hg8oaGUsZnv19-mZl38rgS9ZHw79Rv5QiLcfIZK0faoJSiM0kR3TPuzHXw5dR1SmplKg9QapUd2rMCCkm3DAqWf7NXCHE-BYisMJme_q3_KxO8F-K_6cabfcTsRNz2BftOjR4zFCiGSEjmuEs_I9Iu08qhifzA2ULaq-1rehU7ahe52ZNJjW6wJGo5H4-RE0BLxQqJS0WvmbnqqxtABtmIRZ1OOO7h1D-Chk7Q5KqqkFJhS8XnzM_G3rt4EBonB0k-ud_JWfEkH8o77VSGEaUwM0qBMWdE-wG0aoOd2hXjiCF2MI4rSEE_pq3VZrFqhmYOZR10klEyb2SKml5JxYOml5FJOJpUtetk4yShmcgOxmWIOoTmU2kHf7TDOp2aq4C6pH1jZmVUu2E8FB-aOyHg9oloIUjg5MIBBthikbr3Rw71pS7bNDH32TemNCdZIWsDrJ5WwUsPquS-4kPWTMAzPlZamn3UShIfAlxwo1Vi5wo4AbnPARlbF6yOAXg6E1Wu0p0cA_RzAsGKeI4D2PgNeXpf_5HBSK9dqYemQ6f6TyQIeMp3_8GnlTLl0iR9LR4RpvhcYvPcGnf2MXFWrtb_dYOEcCjHKmEWB-S9vC3qGcfqHDpicF15efgGFuN2Z)
+
+> *Click the diagram to open and edit it on mermaid.live*
+
+---
+
+### Diagram 2 — RAG Pipeline (How AI Retrieval Works)
+
+[![RAG Pipeline](https://mermaid.ink/img/pako:eNqNU2Fv2jAQ_Sun9MumlomuwFY-TAqDRYiu7QLsi1NNJrkQF-cc2aYMSv_7nJBp2UYlLFmR7_LevXtnP3uxStDrg5dKtYkzri3chBGBW2a9WGpeZBD6AXMb7kWBUhBCC0K0WuATly1_vcyRLCYQIKHmVih6OBCUKxEa4zIGs8GfaMjC0Swcj76PIpoi13EGK1IbickSfyy4wXePRlFEX9a73RbOYYXbjdIJ5NzGmaBlo4A_Z_48-Dq6nUU0pkdXDDRKJ40sTAYQK6eNbESCrHISc0ECCq3ywjZIAhaMbkehP3N66n808sQc4D8dnFMCGy0sGrAZAiezQd1gCKHV-uTEVJ_gEEdK_nFyMmCT333C1CqNDYrJJUvR8YtKcTPxnmXKWJRHUleskDzGcgRHsh0m-eIYY5d12ueQOwF10jy8pvnufsbuCitysauGCzd8-1fr0yGbxlziUG0I_HFEM7VCgs_OY43GiHKQnXbrQxsK1HEp1PAnN8T_Ss4N6jdsatdJqfZtaeX-2xpNWXUP9a10My0trk-14dNh0_egQvrViPYVa92S3UqszpAKKftnnbTTw-5FrKTS_bM0TS-M1U58nxRhE-P4D4g28i5en4AIa0DvqtdLL08AuE4OiI-Lbpz2TkAENSDtXmN78QrAuwAvR51zkbhX_uy5y5tX7z3heuW9vPwCldJJXQ==?type=png)](https://mermaid.live/edit#pako:eNqNU2Fv2jAQ_Sun9MumlomuwFY-TAqDRYiu7QLsi1NNJrkQF-cc2aYMSv_7nJBp2UYlLFmR7_LevXtnP3uxStDrg5dKtYkzri3chBGBW2a9WGpeZBD6AXMb7kWBUhBCC0K0WuATly1_vcyRLCYQIKHmVih6OBCUKxEa4zIGs8GfaMjC0Swcj76PIpoi13EGK1IbickSfyy4wXePRlFEX9a73RbOYYXbjdIJ5NzGmaBlo4A_Z_48-Dq6nUU0pkdXDDRKJ40sTAYQK6eNbESCrHISc0ECCq3ywjZIAhaMbkehP3N66n808sQc4D8dnFMCGy0sGrAZAiezQd1gCKHV-uTEVJ_gEEdK_nFyMmCT333C1CqNDYrJJUvR8YtKcTPxnmXKWJRHUleskDzGcgRHsh0m-eIYY5d12ueQOwF10jy8pvnufsbuCitysauGCzd8-1fr0yGbxlziUG0I_HFEM7VCgs_OY43GiHKQnXbrQxsK1HEp1PAnN8T_Ss4N6jdsatdJqfZtaeX-2xpNWXUP9a10My0trk-14dNh0_egQvrViPYVa92S3UqszpAKKftnnbTTw-5FrKTS_bM0TS-M1U58nxRhE-P4D4g28i5en4AIa0DvqtdLL08AuE4OiI-Lbpz2TkAENSDtXmN78QrAuwAvR51zkbhX_uy5y5tX7z3heuW9vPwCldJJXQ==)
+
+> *Click the diagram to open and edit it on mermaid.live*
+
+---
+
+### Diagram 3 — Decision Flow (When Local KB vs Gemini AI is used)
+
+[![Decision Flow](https://mermaid.ink/img/pako:eNqdlFtv2kAQhf_KyHkBKSDubVCbiktIETQpdaWqtaNqscfYZZlBuxsQIvnvXV9ARGolEr9Yls93ds7Z1e6dgEN0uuBEkrdBLJSB70OfwD6zkueaxxDJwOwRtUmYHspQqVzDpO-5KFQQw5QDIe23T0vircRwgb_nQmP1j7bq3GfSzyB3sB8wRYk1DNAnN2CFn55ziTtIJU-fk0UMFch-wfVHaFVrT9C7c-slr0d6iwrGpI0gI3c-jRSiFf9CxdD7OoaAtfGpEIBMB3sov7Cf8vbo_iE3H42n3iiRxlqnISaIa2CSO1AocZMaGV4ngS6iWHmeZei51h-HvCXojX0a8GqtUGsrXyJpaNUq72qwRhXY-grYHWbs7c0X75Z5IRFucZVQ4tMie1ca1XYlkkLHBWCVGXE_2X9DvWbStjeFASYbDA_V3U-ybD9RZ1U1bFVjyNvy6UdiYhAk5M6kIcovkDu2bdwoxcr20PdGQsq5CJbdk3lq-Tw-sTpu9aGKfFftks3SkT0uPIiFmbMBwo2tdsGoIbRdHSbQZmfjzyBKpOxetKJWB9uXAUtW3Ysoii61UbbHLjHhKZAehYKpd0SzJc5jGm9gmgUTta-wNj-DSTfrlYg9EDlRQ9HGq3OIwSEKNq6a_1rjotPsdKL6KWS3-_VQetLfQPULCKOWfc5INDkQzXoD39f_QziX4KxQrUQS2rtq75gYV9mtFQq1dJ6f_wJrnorX?type=png)](https://mermaid.live/edit#pako:eNqdlFtv2kAQhf_KyHkBKSDubVCbiktIETQpdaWqtaNqscfYZZlBuxsQIvnvXV9ARGolEr9Yls93ds7Z1e6dgEN0uuBEkrdBLJSB70OfwD6zkueaxxDJwOwRtUmYHspQqVzDpO-5KFQQw5QDIe23T0vircRwgb_nQmP1j7bq3GfSzyB3sB8wRYk1DNAnN2CFn55ziTtIJU-fk0UMFch-wfVHaFVrT9C7c-slr0d6iwrGpI0gI3c-jRSiFf9CxdD7OoaAtfGpEIBMB3sov7Cf8vbo_iE3H42n3iiRxlqnISaIa2CSO1AocZMaGV4ngS6iWHmeZei51h-HvCXojX0a8GqtUGsrXyJpaNUq72qwRhXY-grYHWbs7c0X75Z5IRFucZVQ4tMie1ca1XYlkkLHBWCVGXE_2X9DvWbStjeFASYbDA_V3U-ybD9RZ1U1bFVjyNvy6UdiYhAk5M6kIcovkDu2bdwoxcr20PdGQsq5CJbdk3lq-Tw-sTpu9aGKfFftks3SkT0uPIiFmbMBwo2tdsGoIbRdHSbQZmfjzyBKpOxetKJWB9uXAUtW3Ysoii61UbbHLjHhKZAehYKpd0SzJc5jGm9gmgUTta-wNj-DSTfrlYg9EDlRQ9HGq3OIwSEKNq6a_1rjotPsdKL6KWS3-_VQetLfQPULCKOWfc5INDkQzXoD39f_QziX4KxQrUQS2rtq75gYV9mtFQq1dJ6f_wJrnorX)
+
+> *Click the diagram to open and edit it on mermaid.live*
 
 <br>
 
